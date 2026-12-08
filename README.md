@@ -1,18 +1,107 @@
-# Hey, I'm Mihael 👋🏻
+# Hey, I'm Mihael Koić 👋🏻
 
-[![Twitter Badge](https://img.shields.io/badge/-@M1haelKoic-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://x.com/M1haelKoic)](https://x.com/M1haelKoic) [![Youtube Badge](https://img.shields.io/badge/-@MihaelKoic-FF0000?style=flat-square&labelColor=FF0000&logo=youtube&logoColor=white&link=https://www.youtube.com/@MihaelKoic)](https://www.youtube.com/@MihaelKoic) [![Instagram Badge](https://img.shields.io/badge/-@MihaelKoic-FF5E0E?style=flat-square&labelColor=FF5E0E&logo=instagram&logoColor=white&link=https://www.instagram.com/@mihael_Koic)](https://www.instagram.com/mihael_koic/?hl=en) [![Website Badge](https://img.shields.io/badge/-Website-007AFF?style=flat-square&labelColor=007AFF&logo=google-chrome&logoColor=white&link=https://mihaelkoic.netlify.app/)]([https://mihaelkoic.netlify.app/](https://mihaelkoic.netlify.app/))
+<p align="center">
+  <img src="./assets/codecraft-studio-logo.png" alt="CodeCraft Studio" width="180">
+</p>
 
+<p align="center">
+  <strong>Founder of CodeCraft Studio · Frontend Developer</strong>
+</p>
 
-Nice to meet you! Currently I work for myself. <br/>
-I love working on new challenges and always have side projects that push my boundaries! <br/>
-Most of the time that side project work is streamed on **Tik Tok**. Feel free to join a session of code and chill ✨
+<p align="center">
+  <a href="https://codecraft-studio.hr/">
+    <img src="https://img.shields.io/badge/CodeCraft%20Studio-Website-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">
+  </a>
+  <a href="https://www.instagram.com/mihael_koic/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+</p>
 
-## My Projects
-You can check them out here  🚀  
+---
 
+### 👨🏻‍💻 About Me
 
-| <img src="/img/IMG_2934.PNG" width="100"/> | <img src="/BeFantasticLogo.png" width="100"/> | <img src="" width="100"/> |
-| - | -  | - |
-| <a href="https://apps.apple.com/us/app/samobus/id6743319362](https://mihaelkoic.netlify.app/samobus" align="center">SamoBus</a> | <a href="https://apps.apple.com/hr/app/fantastic-events/id6760582603" align="center">Fantastic Events</a> | <a href="" align="center"></a> |
+Hi! I'm Mihael, a **Frontend Developer and founder of CodeCraft Studio**, based in Croatia.
 
+I specialize in frontend development, creating modern, responsive, and user-friendly websites and applications. I also have experience with backend development, databases, and server infrastructure, allowing me to work across different parts of a project.
 
+Through CodeCraft Studio, I independently manage projects from initial ideas and design to development, deployment, and maintenance.
+
+I'm passionate about technology, software development, and building digital products that solve real-world problems.
+
+### 🚀 CodeCraft Studio
+
+**CodeCraft Studio** is my independent software development business focused on creating digital solutions for businesses, events, and organizations.
+
+Services include:
+
+- **Website Development** — Modern, responsive business websites.
+- **Web Applications** — Custom platforms, dashboards, and management systems.
+- **Mobile Applications** — Native iOS applications and mobile solutions.
+- **Backend & Databases** — APIs, database integration, and server-side functionality.
+- **UI/UX Implementation** — Turning designs into functional user interfaces.
+- **Deployment & Maintenance** — Hosting, server configuration, updates, and technical support.
+
+🌐 Website: https://codecraft-studio.hr/  
+📧 Email: info@codecraft-studio.hr
+
+### 🛠️ Technologies & Tools
+
+**Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,swift" alt="Programming languages">
+</p>
+
+**Frameworks & Platforms**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,docker" alt="Frameworks and platforms">
+</p>
+
+**Development Tools & Design**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,apple,figma,github" alt="Development tools">
+</p>
+
+- Swift
+- SwiftUI
+- HTML5
+- CSS3
+- JavaScript
+- Docker
+- Supabase
+- PostgreSQL
+- Visual Studio Code
+- Xcode
+- Figma
+- Git & GitHub
+
+### 💻 Selected Work
+
+Some of the websites and digital products I've worked on:
+
+- **Pizza Buldog** — Website development.
+- **CodeCraft Studio** — Business website and digital presence.
+- **SamoBus** — Public transport timetable application.
+- **Fantastic Events** — Event platform and mobile application.
+
+### 🤝 Contact
+
+Have an idea, a project, or want to work together? Feel free to get in touch.
+
+<p align="center">
+  📧 <a href="mailto:info@codecraft-studio.hr">info@codecraft-studio.hr</a>
+</p>
+
+<p align="center">
+  🌐 <a href="https://codecraft-studio.hr/">codecraft-studio.hr</a>
+</p>
+
+---
+
+<p align="center">
+  <strong>Mihael Koić · CodeCraft Studio</strong><br>
+  <i>Turning ideas into digital experiences. ✨</i>
+</p>
