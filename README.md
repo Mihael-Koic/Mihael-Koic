@@ -34,10 +34,9 @@ Whether it's a new website, an app or a technical problem to solve — my inbox 
 </div>
 <br>
 <div align="center">
-Mihael Koić · CodeCraft Studio
+© 2026 Mihael Koić · CodeCraft Studio <br> <br>
 
 <sub>Turning ideas into digital experiences. ✨</sub>
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:F97316&height=110&section=footer" width="100%" alt="">
 </div>
